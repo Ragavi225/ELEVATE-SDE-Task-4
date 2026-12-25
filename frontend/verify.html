@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Certificate - CredVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>CredVault</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="request.html">Request</a>
+            <a href="track.html">Track</a>
+            <a href="verify.html">Verify</a>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <h1>Verify Certificate</h1>
+        <p>Enter your Certificate ID to check its validity.</p>
+
+        <form id="verifyForm">
+            <label for="certificateId">Certificate ID</label>
+            <input
+                type="text"
+                id="certificateId"
+                placeholder="Enter Certificate ID"
+                required
+            >
+
+            <button type="submit">Verify Certificate</button>
+        </form>
+
+        <div id="verifyResult" class="track-result" style="display:none;">
+            <h3>Certificate Details</h3>
+            <p><strong>Name:</strong> <span id="verifyName"></span></p>
+            <p><strong>Phone:</strong> <span id="verifyPhone"></span></p>
+            <p><strong>Issued On:</strong> <span id="verifyDate"></span></p>
+            <p><strong>Status:</strong> <span id="verifyStatus"></span></p>
+        </div>
+
+        <p id="verifyError" class="error-message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 CredVault. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

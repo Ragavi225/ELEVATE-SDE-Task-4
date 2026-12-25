@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Applications - CredVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>CredVault Admin</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="admin-applications.html">Applications</a>
+            <a href="admin-certificates.html">Certificates</a>
+            <a href="admin-login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <h1>Manage Applications</h1>
+        <p>View, approve or reject certificate applications.</p>
+
+        <div style="overflow-x:auto;">
+            <table id="applicationsTable">
+                <thead>
+                    <tr>
+                        <th>Application ID</th>
+                        <th>Name</th>
+                        <th>Phone</th>
+                        <th>Gender</th>
+                        <th>City</th>
+                        <th>State</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="applicationsBody"></tbody>
+            </table>
+        </div>
+
+        <p id="applicationsMessage"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 CredVault. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

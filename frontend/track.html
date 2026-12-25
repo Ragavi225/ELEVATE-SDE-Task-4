@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Application - CredVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CredVault</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="request.html">Request</a>
+        <a href="track.html">Track</a>
+        <a href="verify.html">Verify</a>
+    </nav>
+</header>
+
+<main class="form-container">
+
+    <h1>Track Application</h1>
+
+    <p class="form-description">
+        Enter your Application ID to check your application status.
+    </p>
+
+    <form id="trackForm">
+
+        <label for="applicationID">Application ID</label>
+
+        <input
+            type="text"
+            id="applicationID"
+            placeholder="Example: APP-0001"
+            required
+        >
+
+        <button type="submit" class="submit-btn">
+            Track Application
+        </button>
+
+    </form>
+
+    <div id="trackResult" class="track-result" hidden>
+        <h2>Application Details</h2>
+
+        <p><strong>Application ID:</strong> <span id="resultID"></span></p>
+        <p><strong>Name:</strong> <span id="resultName"></span></p>
+        <p><strong>Status:</strong> <span id="resultStatus"></span></p>
+        <p><strong>Submission Date:</strong> <span id="resultDate"></span></p>
+    </div>
+
+    <div id="trackError" class="error-message" hidden>
+        Application not found. Please check your Application ID.
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 CredVault. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

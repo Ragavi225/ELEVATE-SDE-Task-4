@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Certificate - CredVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CredVault</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="request.html">Request</a>
+        <a href="track.html">Track</a>
+        <a href="verify.html">Verify</a>
+    </nav>
+</header>
+
+<main class="form-container">
+
+    <h1>Request Certificate</h1>
+    <p class="form-description">
+        Enter your details to request a certificate.
+    </p>
+
+    <form id="requestForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your full name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone"
+               placeholder="Enter 10-digit phone number"
+               pattern="[0-9]{10}" maxlength="10" required>
+
+        <label>Gender</label>
+        <div class="gender-options">
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+
+        <label for="city">City</label>
+        <input type="text" id="city"
+               placeholder="Enter your city" required>
+
+        <label for="state">State / Union Territory</label>
+        <select id="state" required>
+            <option value="">Select your state</option>
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+            <option>Andaman and Nicobar Islands</option>
+            <option>Chandigarh</option>
+            <option>Dadra and Nagar Haveli and Daman and Diu</option>
+            <option>Delhi</option>
+            <option>Jammu and Kashmir</option>
+            <option>Ladakh</option>
+            <option>Lakshadweep</option>
+            <option>Puducherry</option>
+        </select>
+
+        <button type="submit" class="submit-btn">
+            Submit Request
+        </button>
+
+    </form>
+
+    <div id="successMessage" class="success-message" hidden>
+    <h2>Application submitted successfully!</h2>
+    <p id="applicationId"></p>
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 CredVault. All Rights Reserved.</p>
+</footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
